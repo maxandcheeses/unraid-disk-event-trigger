@@ -2,7 +2,7 @@
 <!DOCTYPE PLUGIN [
 <!ENTITY name      "unraid-disk-event-trigger">
 <!ENTITY author    "Maxwell Luong">
-<!ENTITY version   "2026.08.03.38">
+<!ENTITY version   "2026.12.01">
 <!ENTITY pluginURL "https://github.com/maxandcheeses/unraid-disk-event-trigger/raw/main/unraid-disk-event-trigger.plg">
 <!ENTITY srcURL     "https://github.com/maxandcheeses/unraid-disk-event-trigger/releases/download/v&version;/unraid-disk-event-trigger.txz">
 <!ENTITY srcMD5     "96b2b51ffc4e5a5e3657f8e91e471d84">
@@ -11,6 +11,9 @@
 <PLUGIN name="&name;" author="&author;" version="&version;" pluginURL="&pluginURL;" launch="Settings/unraid-disk-event-trigger" icon="images/icon.png" min="6.9">
 
 <CHANGES>
+###2026.12.01
+- Change: plugin author now shows as Maxwell Luong.
+
 ###2026.08.03.38
 - Fix: **+ Add Rule** was completely broken - clicking it silently failed to add anything. The MQTT block's Payload field fell back to a leftover reference to the rule-level `direction` variable removed when the Action dropdown was deleted in v2026.08.03.23, throwing a ReferenceError partway through rendering a new rule (which starts with no payload set) and aborting the whole render. Existing rules were unaffected since they already have a payload saved. Payload now defaults to plain "ON" instead.
 
