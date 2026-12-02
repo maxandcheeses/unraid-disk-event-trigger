@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE PLUGIN [
 <!ENTITY name      "unraid-disk-event-trigger">
-<!ENTITY author    "maxandcheeses">
+<!ENTITY author    "Maxwell Luong">
 <!ENTITY version   "2026.08.03.38">
 <!ENTITY pluginURL "https://github.com/maxandcheeses/unraid-disk-event-trigger/raw/main/unraid-disk-event-trigger.plg">
 <!ENTITY srcURL     "https://github.com/maxandcheeses/unraid-disk-event-trigger/releases/download/v&version;/unraid-disk-event-trigger.txz">
